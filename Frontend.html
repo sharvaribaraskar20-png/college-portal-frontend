@@ -1,0 +1,358 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Career Portal - Higher Studies & Placement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0284c7 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .blob {
+            position: absolute;
+            opacity: 0.1;
+            border-radius: 50%;
+            z-index: 0;
+        }
+        .stat-card {
+            transition: all 0.3s ease;
+        }
+        .stat-card:hover {
+            background: white;
+            color: #1e3a8a;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="w-10 h-10 bg-blue-600 rounded-md flex items-center justify-center text-white font-bold text-xl">UCP</div>
+                        <span class="ml-2 text-xl font-semibold text-blue-600">University Career Portal</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-blue-600 font-medium">Home</a>
+                    <a href="#placement" class="text-gray-600 hover:text-blue-600 transition">Placement</a>
+                    <a href="#higher-studies" class="text-gray-600 hover:text-blue-600 transition">Higher Studies</a>
+                    <a href="#training" class="text-gray-600 hover:text-blue-600 transition">Training</a>
+                    <a href="#resources" class="text-gray-600 hover:text-blue-600 transition">Resources</a>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Student Login</button>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-toggle" class="text-gray-600">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#home" class="block py-2 text-blue-600">Home</a>
+            <a href="#placement" class="block py-2 text-gray-600 hover:text-blue-600">Placement</a>
+            <a href="#higher-studies" class="block py-2 text-gray-600 hover:text-blue-600">Higher Studies</a>
+            <a href="#training" class="block py-2 text-gray-600 hover:text-blue-600">Training</a>
+            <a href="#resources" class="block py-2 text-gray-600 hover:text-blue-600">Resources</a>
+            <button class="w-full bg-blue-600 text-white px-4 py-2 rounded-md mt-2 hover:bg-blue-700">Student Login</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center z-10 relative">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Unlock Your Future with Our Career Portal</h1>
+                    <p class="text-xl mb-8 opacity-90">Comprehensive resources for placements, higher studies, and skill development to help you build a successful career.</p>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <button class="bg-white text-blue-600 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition">Register Now</button>
+                        <button class="border-2 border-white text-white px-6 py-3 rounded-md font-medium hover:bg-white hover:text-blue-600 transition">Explore Programs</button>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.s4iF_gZqt_ATLYrYlVikGwHaE8?pid=Api&P=0&h=180" alt="Diverse group of college students collaborating on a project in a modern campus environment" class="rounded-lg shadow-2xl w-full max-w-md" />
+                </div>
+            </div>
+        </div>
+        <div class="blob bg-blue-300 w-64 h-64 -top-20 -right-20"></div>
+        <div class="blob bg-blue-400 w-80 h-80 -bottom-40 -left-20"></div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="stat-card bg-blue-600 text-white p-6 rounded-lg text-center">
+                    <div class="text-4xl font-bold mb-2">150+</div>
+                    <div class="text-lg">Companies Recruited</div>
+                </div>
+                <div class="stat-card bg-blue-600 text-white p-6 rounded-lg text-center">
+                    <div class="text-4xl font-bold mb-2">95%</div>
+                    <div class="text-lg">Placement Rate</div>
+                </div>
+                <div class="stat-card bg-blue-600 text-white p-6 rounded-lg text-center">
+                    <div class="text-4xl font-bold mb-2">50+</div>
+                    <div class="text-lg">Global Universities</div>
+                </div>
+                <div class="stat-card bg-blue-600 text-white p-6 rounded-lg text-center">
+                    <div class="text-4xl font-bold mb-2">1000+</div>
+                    <div class="text-lg">Students Trained</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Section -->
+    <section id="placement" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Campus Placement Opportunities</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Connect with top employers and kickstart your professional journey</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover transition">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                <i class="fas fa-briefcase text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-semibold">Upcoming Drives</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">View all the upcoming campus recruitment drives and apply for positions matching your profile.</p>
+                        <a href="#" class="text-blue-600 font-medium inline-flex items-center">View Drives <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover transition">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-600">
+                                <i class="fas fa-building text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-semibold">Company Profiles</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Explore detailed profiles of recruiting companies, their work culture, and job roles offered.</p>
+                        <a href="#" class="text-blue-600 font-medium inline-flex items-center">Browse Companies <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover transition">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-purple-600">
+                                <i class="fas fa-file-alt text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-semibold">Placement Records</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Access historical placement data including salary statistics, hiring trends, and alumni feedback.</p>
+                        <a href="#" class="text-blue-600 font-medium inline-flex items-center">View Records <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="bg-blue-600 text-white px-8 py-3 rounded-md font-medium hover:bg-blue-700 transition inline-flex items-center">
+                    Register for Placements
+                    <i class="fas fa-user-plus ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Higher Studies Section -->
+    <section id="higher-studies" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Higher Studies Guidance</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Resources to help you pursue advanced education nationally and internationally</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center mb-16">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://wallpapercave.com/wp/wp2468650.jpg" alt="College graduate in cap and gown holding diploma with university building in background" class="rounded-lg shadow-xl w-full" />
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h3 class="text-2xl font-semibold mb-6">Global University Partners</h3>
+                    <p class="text-gray-600 mb-6">We have established partnerships with 50+ top universities worldwide offering special benefits to our graduates including application fee waivers, priority consideration, and scholarships.</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-start mb-4">
+                            <div class="text-green-500 mr-3 mt-1"><i class="fas fa-check-circle"></i></div>
+                            <div>GRE/TOEFL/GMAT Prep</div>
+                        </div>
+                        <div class="flex items-start mb-4">
+                            <div class="text-green-500 mr-3 mt-1"><i class="fas fa-check-circle"></i></div>
+                            <div>Application Assistance</div>
+                        </div>
+                        <div class="flex items-start mb-4">
+                            <div class="text-green-500 mr-3 mt-1"><i class="fas fa-check-circle"></i></div>
+                            <div>Alumni Network</div>
+                        </div>
+                        <div class="flex items-start mb-4">
+                            <div class="text-green-500 mr-3 mt-1"><i class="fas fa-check-circle"></i></div>
+                            <div>Scholarship Guidance</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700 transition">View Partner Universities</button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-globe-americas text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">International Study Guidance</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Comprehensive support for studying abroad including country selection, visa assistance, and pre-departure orientation.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <div class="text-blue-500 mr-2 mt-1"><i class="fas fa-check text-sm"></i></div>
+                            <div>Country-wise university rankings</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="text-blue-500 mr-2 mt-1"><i class="fas fa-check text-sm"></i></div>
+                            <div>Scholarship databases</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="text-blue-500 mr-2 mt-1"><i class="fas fa-check text-sm"></i></div>
+                            <div>Student visa workshops</div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 mr-4">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Domestic Higher Education</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Information about postgraduate programs in India including entrance exam preparation, application timelines, and funding options.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <div class="text-green-500 mr-2 mt-1"><i class="fas fa-check text-sm"></i></div>
+                            <div>GATE/CAT/XAT coaching</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="text-green-500 mr-2 mt-1"><i class="fas fa-check text-sm"></i></div>
+                            <div>IISc/IIT/NIT information</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="text-green-500 mr-2 mt-1"><i class="fas fa-check text-sm"></i></div>
+                            <div>Research opportunities</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Section -->
+    <section id="training" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Skill Development Training</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Enhance your employability through our structured training programs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-lg card-hover">
+                    <img src="https://www.technofunc.com/media/zoo/images/Technical_Skills_technofunc_e6e2cb133a602be7f5638113277ccb52.jpg"
+
+
+
+
+
+
+
+
+.co/600x400" alt="Coding workshop with students working on laptops with instructor assisting" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-blue-100 text-blue-600 p-2 rounded-md mr-3">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3 class="font-semibold text-lg">Technical Skills</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Master in-demand skills like programming, cloud computing, data science, and AI/ML through hands-on training.</p>
+                        <ul class="text-sm text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <div class="text-blue-500 mr-2 mt-1"><i class="fas fa-check text-xs"></i></div>
+                                <div>Certified courses from industry experts</div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-blue-500 mr-2 mt-1"><i class="fas fa-check text-xs"></i></div>
+                                <div>Project-based learning</div>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-blue-600 text-sm font-medium inline-flex items-center">View Programs <i class="fas fa-chevron-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-lg card-hover">
+                    <img src="https://imageio.forbes.com/specials-images/imageserve/631ee877cec6e2d404d7038e/0x0.jpg?" alt="Professional communication workshop with participants engaged in discussion" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-purple-100 text-purple-600 p-2 rounded-md mr-3">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3 class="font-semibold text-lg">Soft Skills</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Develop essential workplace skills including communication, teamwork, leadership, and problem-solving.</p>
+                        <ul class="text-sm text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <div class="text-purple-500 mr-2 mt-1"><i class="fas fa-check text-xs"></i></div>
+                                <div>Corporate communication training</div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-purple-500 mr-2 mt-1"><i class="fas fa-check text-xs"></i></div>
+                                <div>Group activities & simulations</div>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-blue-600 text-sm font-medium inline-flex items-center">View Programs <i class="fas fa-chevron-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-lg card-hover">
+                    <img src="https://www.cheggindia.com/wp-content/uploads/2022/11/Understanding-the-Value-of-Career-Planning.png" alt="Mock interview session between student and corporate executive in professional setting" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <div class="bg-green-100 text-green-600 p-2 rounded-md mr-3">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <h3 class="font-semibold text-lg">Career Preparation</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Get placement-ready with resume building, interview preparation, and corporate etiquette training.</p>
+                        <ul class="text-sm text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <div class="text-green-500 mr-2 mt-1"><i class="fas fa-check text-xs"></i></div>
+                                <div>Resume & LinkedIn optimization</div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="text-green-500 mr-2 mt-1"><i class="fas fa-check text-xs"></i></div>
+                                <div>Mock interviews with HR professionals</div>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-blue-600 text-sm font-medium inline-flex items-center">View Programs <i class="fas fa-chevron-right ml-1 text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="bg-blue-600 text-
